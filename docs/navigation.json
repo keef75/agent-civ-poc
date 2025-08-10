@@ -1,0 +1,133 @@
+{
+  "project": {
+    "name": "Agent Civilization — Five-Node DAG POC",
+    "version": "1.1.0",
+    "description": "Multi-agent collaboration system with cryptographic provenance",
+    "last_updated": "2025-01-19"
+  },
+  "documentation_structure": {
+    "entry_point": "docs/index.md",
+    "sections": [
+      {
+        "title": "Getting Started",
+        "files": [
+          {"name": "README.md", "path": "../README.md", "type": "quick_start"},
+          {"name": "CLAUDE.md", "path": "../CLAUDE.md", "type": "comprehensive_guide"},
+          {"name": "Documentation Index", "path": "index.md", "type": "navigation"}
+        ]
+      },
+      {
+        "title": "Technical Reference",
+        "files": [
+          {"name": "API Reference", "path": "api-reference.md", "type": "api_docs"},
+          {"name": "Agent Development Guide", "path": "agent-guide.md", "type": "development_guide"},
+          {"name": "Research Notes", "path": "research-notes.md", "type": "research"}
+        ]
+      },
+      {
+        "title": "Core Framework",
+        "files": [
+          {"name": "Message Schemas", "path": "../schemas.py", "type": "source_code"},
+          {"name": "Provenance System", "path": "../provenance.py", "type": "source_code"},
+          {"name": "Bundle Generation", "path": "../bundle.py", "type": "source_code"}
+        ]
+      },
+      {
+        "title": "Orchestration & Tools",
+        "files": [
+          {"name": "DAG Runner", "path": "../runner.py", "type": "source_code"},
+          {"name": "Baseline Measurement", "path": "../baseline.py", "type": "source_code"},
+          {"name": "Test Execution", "path": "../scripts/run_pytests.sh", "type": "script"}
+        ]
+      },
+      {
+        "title": "Agent System",
+        "files": [
+          {"name": "Core Agents", "path": "../.claude/agents/", "type": "agent_definitions"},
+          {"name": "Agent Variants", "path": "../.claude/agents/", "type": "agent_variants"},
+          {"name": "Policy Learning", "path": "../policy.json", "type": "configuration"}
+        ]
+      },
+      {
+        "title": "Test Suite & Implementation",
+        "files": [
+          {"name": "Current Implementation", "path": "../solution.py", "type": "source_code"},
+          {"name": "Test Suite", "path": "../tests/test_add_fractions.py", "type": "test_code"},
+          {"name": "Test Results", "path": "../.pytest_results.json", "type": "test_results"}
+        ]
+      },
+      {
+        "title": "Artifacts & Logs",
+        "files": [
+          {"name": "Provenance Bundle", "path": "../bundle.json", "type": "artifact"},
+          {"name": "Conversation Logs", "path": "../logs/", "type": "logs"},
+          {"name": "Policy State", "path": "../policy.json", "type": "state"}
+        ]
+      }
+    ]
+  },
+  "agent_directory": {
+    "core_agents": [
+      {"name": "dcp-decomposer", "role": "Task decomposition", "tools": []},
+      {"name": "gen-coder", "role": "Code generation", "tools": ["Read", "Write", "Edit"]},
+      {"name": "adv-challenger", "role": "Adversarial testing", "tools": ["Read", "Write", "Edit"]},
+      {"name": "ver-checker", "role": "Test verification", "tools": ["Bash", "Read", "Grep"]},
+      {"name": "arb-arbiter", "role": "Final decisions", "tools": ["Bash", "Read", "Write"]}
+    ],
+    "agent_variants": [
+      {"name": "gen-coder-a", "approach": "Conservative implementation"},
+      {"name": "gen-coder-b", "approach": "Performance optimization"},
+      {"name": "ver-checker-a", "approach": "Strict validation"},
+      {"name": "ver-checker-b", "approach": "Fast validation"},
+      {"name": "adv-challenger-a", "approach": "Extreme edge cases"}
+    ]
+  },
+  "message_types": [
+    {"type": "SPEC", "purpose": "Task decomposition", "source": "DCP", "target": "GEN,ADV"},
+    {"type": "CANDIDATE", "purpose": "Implementation proposal", "source": "GEN", "target": "VER,ARB"},
+    {"type": "CHALLENGE", "purpose": "Adversarial test case", "source": "ADV", "target": "VER,ARB"},
+    {"type": "CHECK", "purpose": "Verification result", "source": "VER", "target": "ARB"},
+    {"type": "BELIEF", "purpose": "Confidence assessment", "source": "ARB", "target": "system"},
+    {"type": "FINAL", "purpose": "Final decision", "source": "ARB", "target": "system"}
+  ],
+  "tool_permissions": {
+    "Read": ["gen-coder", "gen-coder-a", "gen-coder-b", "adv-challenger", "adv-challenger-a", "ver-checker", "ver-checker-a", "ver-checker-b", "arb-arbiter"],
+    "Write": ["gen-coder", "gen-coder-a", "gen-coder-b", "adv-challenger", "adv-challenger-a", "arb-arbiter"],
+    "Edit": ["gen-coder", "gen-coder-a", "gen-coder-b", "adv-challenger", "adv-challenger-a"],
+    "Bash": ["ver-checker", "ver-checker-a", "ver-checker-b", "arb-arbiter"],
+    "Grep": ["ver-checker", "ver-checker-a", "ver-checker-b"]
+  },
+  "execution_commands": {
+    "testing": [
+      {"command": "bash scripts/run_pytests.sh", "description": "Run test suite"},
+      {"command": "python bundle.py", "description": "Generate provenance bundle"}
+    ],
+    "orchestration": [
+      {"command": "python runner.py add_fractions 1", "description": "Run automated DAG"},
+      {"command": "python baseline.py", "description": "Run baseline measurement"},
+      {"command": "python baseline.py compare", "description": "Compare performance"}
+    ]
+  },
+  "file_patterns": {
+    "logs": "logs/round-*.ndjson",
+    "agents": ".claude/agents/*.md",
+    "tests": "tests/test_*.py",
+    "source": "*.py",
+    "config": "*.json",
+    "docs": "docs/*.md"
+  },
+  "research_status": {
+    "current_task": "add_fractions implementation",
+    "success_metrics": {
+      "tests_passed": "7/7",
+      "belief_confidence": "0.95/1.0",
+      "merkle_root": "241e55c3e96e418dda84ba051d8556e10cdd5fcc04a7e10f97bc0efe6e069b3b"
+    },
+    "next_steps": [
+      "Implement real agent integration (replace mocks)",
+      "Add policy learning loop with reward calculation",
+      "Scale to symbolic algebra tasks",
+      "Deploy committee voting with 10+ agents"
+    ]
+  }
+}

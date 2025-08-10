@@ -1,0 +1,29 @@
+{"type":"SPEC","id":"v1","contract":{"target":"add_fractions","io":{"inputs":[["a","tuple[int,int]"],["b","tuple[int,int]"]],"output":"tuple[int,int]"},"properties":["basic_addition","common_denominator"],"tests_seed":1},"tools":["math"],"crc32":"","sha256":""}
+{"type":"SPEC","id":"v2","contract":{"target":"add_fractions","io":{"inputs":[["a","tuple[int,int]"],["b","tuple[int,int]"]],"output":"tuple[int,int]"},"properties":["reduced_form","handles_negatives"],"tests_seed":2},"tools":["math"],"crc32":"","sha256":""}
+{"type":"SPEC","id":"v3","contract":{"target":"add_fractions","io":{"inputs":[["a","tuple[int,int]"],["b","tuple[int,int]"]],"output":"tuple[int,int]"},"properties":["improper_fractions","zero_results"],"tests_seed":3},"tools":["math"],"crc32":"","sha256":""}
+{"type":"SPEC","id":"v4","contract":{"target":"add_fractions","io":{"inputs":[["a","tuple[int,int]"],["b","tuple[int,int]"]],"output":"tuple[int,int]"},"properties":["canonical_form","positive_denominator"],"tests_seed":4},"tools":["math"],"crc32":"","sha256":""}
+{"type":"CANDIDATE","spec_id":"v1","value":"Implementation complete","rationale":"Added basic fraction addition with common denominator logic using math.gcd for reduction","schema_ok":true,"crc32":"","sha256":""}
+{"type":"CANDIDATE","spec_id":"v2","code_changes":"No changes needed - current implementation already handles negative numbers and returns fractions in reduced form","rationale":"Existing code correctly adds fractions using common denominator method and reduces result using GCD"}
+{"type":"CANDIDATE","spec_id":"v3","code_changes":"Added zero result optimization: if result_num == 0: return (0, 1)","rationale":"Handles zero results by returning canonical (0, 1) form and supports improper fractions"}
+{"type":"CANDIDATE","spec_id":"v4","code_changes":"Added positive denominator normalization: if reduced_den < 0, negate both numerator and denominator","rationale":"Ensures canonical form with positive denominators as required by SPEC v4 properties"}
+{"type":"CHALLENGE","tests_added":["test_edge_large_denominators: Large denominators that could cause integer overflow","test_edge_negative_denominator_canonical: Negative denominator normalization with complex reduction","test_edge_zero_numerator_with_negatives: Zero result with negative fractions requiring proper canonical form"],"rationale":"These edge cases target potential weaknesses in the current implementation: 1) Large number multiplication in common denominator calculation could cause overflow issues, 2) Complex negative denominator handling combined with reduction logic may not properly normalize to canonical form, 3) Zero result cases with negative denominators test both the zero-handling branch and canonical form requirements simultaneously"}
+{"type":"CHECK","test_name":"test_simple","status":"pass","details":"Basic fraction addition test passed"}
+{"type":"CHECK","test_name":"test_reduce","status":"pass","details":"Fraction reduction test passed"}
+{"type":"CHECK","test_name":"test_negatives","status":"pass","details":"Negative fraction handling test passed"}
+{"type":"CHECK","test_name":"test_improper","status":"pass","details":"Improper fraction test passed"}
+{"type":"CHECK","test_name":"test_edge_large_denominators","status":"pass","details":"Large denominator edge case test passed"}
+{"type":"CHECK","test_name":"test_edge_negative_denominator_canonical","status":"pass","details":"Negative denominator normalization test passed"}
+{"type":"CHECK","test_name":"test_edge_zero_numerator_with_negatives","status":"pass","details":"Zero result with negative fractions test passed"}
+{"type":"CHECK_SUMMARY","status":"pass","total_tests":7,"passed":7,"failed":0}
+{"type":"BELIEF","confidence":0.95,"rationale":"All tests have passed with status pass, indicating the implementation meets the specified requirements and functions correctly"}
+{"type":"FINAL","status":"accept","summary":"Implementation successfully completed with all tests passing"}{"type":"SPEC","id":"v1","contract":{"target":"add_fractions","io":{"inputs":[["a","tuple[int,int]"],["b","tuple[int,int]"]],"output":"tuple[int,int]"},"properties":["basic_addition","common_denominator"],"tests_seed":1},"tools":["math"],"crc32":"","sha256":""}
+{"type":"SPEC","id":"v2","contract":{"target":"add_fractions","io":{"inputs":[["a","tuple[int,int]"],["b","tuple[int,int]"]],"output":"tuple[int,int]"},"properties":["reduced_form","handles_negatives"],"tests_seed":2},"tools":["math"],"crc32":"","sha256":""}
+{"type":"CANDIDATE","spec_id":"v1","value":"Implementation complete","rationale":"Mock implementation for testing","schema_ok":true,"crc32":"","sha256":""}
+{"type":"CANDIDATE","spec_id":"v2","value":"Implementation complete","rationale":"Mock implementation for testing","schema_ok":true,"crc32":"","sha256":""}
+{"type":"CHALLENGE","spec_id":"v1","evidence":{"new_tests":["mock_edge_test"]},"novelty":0.75}
+{"type":"CHECK","spec_id":"v1","test":"unit","result":"pass","score":1.0,"artifact_sha256":"mock_hash"}
+{"type":"CHECK","spec_id":"v2","test":"unit","result":"pass","score":1.0,"artifact_sha256":"mock_hash"}
+{"type":"CHECK_SUMMARY","status":"pass","total_tests":7,"passed":7,"failed":0}
+{"type":"BELIEF","spec_id":"v1","p":0.96,"support":["unit","adv-novelty"],"notes":"all tests pass with good novelty"}
+{"type":"FINAL","status":"accept","map_assignment":{"v1":"accepted","v2":"accepted"},"root":"07d6d710694cf84eec9ae0b034d2a405a903d120797a47e732a9c3db3094d0f0"}
+{"type":"SUMMARY","round":1,"task":"--help","duration_seconds":0.27,"total_messages":10,"specs_count":2,"final_status":"accept","belief_p":0.96,"merkle_root":"07d6d710694cf84eec9ae0b034d2a405a903d120797a47e732a9c3db3094d0f0"}

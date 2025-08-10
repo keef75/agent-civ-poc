@@ -1,0 +1,280 @@
+{
+  "approach": "baseline_no_adv",
+  "rounds": 30,
+  "avg_duration": 0.2,
+  "avg_agent_actions": 8.0,
+  "avg_error_rate": 1.0,
+  "avg_tokens": 4000.0,
+  "all_results": [
+    {
+      "round": 1,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 2,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 3,
+      "approach": "no_adv",
+      "duration": 0.19,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 4,
+      "approach": "no_adv",
+      "duration": 0.19,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 5,
+      "approach": "no_adv",
+      "duration": 0.19,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 6,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 7,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 8,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 9,
+      "approach": "no_adv",
+      "duration": 0.19,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 10,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 11,
+      "approach": "no_adv",
+      "duration": 0.19,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 12,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 13,
+      "approach": "no_adv",
+      "duration": 0.21,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 14,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 15,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 16,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 17,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 18,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 19,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 20,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 21,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 22,
+      "approach": "no_adv",
+      "duration": 0.19,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 23,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 24,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 25,
+      "approach": "no_adv",
+      "duration": 0.19,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 26,
+      "approach": "no_adv",
+      "duration": 0.19,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 27,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 28,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 29,
+      "approach": "no_adv",
+      "duration": 0.21,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    },
+    {
+      "round": 30,
+      "approach": "no_adv",
+      "duration": 0.2,
+      "agent_actions": 8,
+      "pytest_passed": false,
+      "estimated_tokens": 4000,
+      "error_rate": 1.0
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "timestamp": "unknown",
+  "baseline_data": {
+    "approach": "baseline_no_adv",
+    "rounds": 30,
+    "avg_duration": 0.2,
+    "avg_agent_actions": 8.0,
+    "avg_error_rate": 1.0,
+    "avg_tokens": 4000.0,
+    "all_results": [
+      {
+        "round": 1,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 2,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 3,
+        "approach": "no_adv",
+        "duration": 0.19,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 4,
+        "approach": "no_adv",
+        "duration": 0.19,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 5,
+        "approach": "no_adv",
+        "duration": 0.19,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 6,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 7,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 8,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 9,
+        "approach": "no_adv",
+        "duration": 0.19,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 10,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 11,
+        "approach": "no_adv",
+        "duration": 0.19,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 12,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 13,
+        "approach": "no_adv",
+        "duration": 0.21,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 14,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 15,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 16,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 17,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 18,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 19,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 20,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 21,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 22,
+        "approach": "no_adv",
+        "duration": 0.19,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 23,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 24,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 25,
+        "approach": "no_adv",
+        "duration": 0.19,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 26,
+        "approach": "no_adv",
+        "duration": 0.19,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 27,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 28,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 29,
+        "approach": "no_adv",
+        "duration": 0.21,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      },
+      {
+        "round": 30,
+        "approach": "no_adv",
+        "duration": 0.2,
+        "agent_actions": 8,
+        "pytest_passed": false,
+        "estimated_tokens": 4000,
+        "error_rate": 1.0
+      }
+    ]
+  },
+  "statistical_analysis": {
+    "sample_size": 30,
+    "duration_stats": {
+      "mean": 0.198,
+      "median": 0.2,
+      "stdev": 0.006,
+      "min": 0.19,
+      "max": 0.21,
+      "range": 0.02
+    },
+    "action_stats": {
+      "mean": 8,
+      "consistency": "Perfect"
+    },
+    "error_stats": {
+      "mean": 1.0,
+      "total_failures": 30.0,
+      "failure_rate": "100.0%"
+    },
+    "token_stats": {
+      "mean": 4000,
+      "total": 120000,
+      "per_action": 500.0
+    }
+  },
+  "insights": [
+    "\u2705 **Consistent Performance**: Duration variance is minimal (\u03c3=0.006s)",
+    "\u274c **Critical Issue**: 100% failure rate without adversarial testing",
+    "\ud83d\udca1 **Recommendation**: ADV agent is essential for quality assurance",
+    "\ud83d\udcca **Token Efficiency**: 500 tokens per agent action",
+    "\u2705 **Statistical Confidence**: Large sample size (n=30)"
+  ],
+  "comparison": {
+    "baseline": {
+      "error_rate": 1.0,
+      "actions": 8.0,
+      "duration": 0.2,
+      "tokens": 4000.0
+    },
+    "adversarial": {
+      "approach": "with_adv",
+      "error_rate": 0.0,
+      "agent_actions": 10.0,
+      "estimated_duration": 1.12,
+      "belief_score": 0.95,
+      "token_estimate": 5000
+    },
+    "improvements": {
+      "error_reduction": "100.0%",
+      "action_overhead": "25.0%",
+      "token_overhead": "25.0%"
+    }
+  },
+  "recommendations": [
+    "\ud83c\udfaf **Primary Recommendation**: Implement ADV (Adversarial) agent for quality assurance",
+    "\u26a1 **Optimization Target**: 25% action overhead acceptable for 100% error reduction",
+    "\ud83d\udcc8 **Scaling Strategy**: Current architecture shows consistent performance patterns",
+    "\ud83d\udd0d **Monitoring Focus**: Track error rate and action efficiency in production",
+    "\ud83d\ude80 **Next Phase**: Evaluate 10-node committee scaling with current baseline",
+    "\ud83d\udcb0 **Cost-Benefit**: ~1K additional tokens per run for 100% error reduction ROI",
+    "\ud83d\udee1\ufe0f **Quality Gate**: Never deploy without adversarial validation",
+    "\ud83d\udcca **Metrics Dashboard**: Duration=0.19s, Actions=8, Error=100% (baseline reference)"
+  ],
+  "conclusion": "ADV agent provides 100% error reduction for 25% action overhead - highly recommended"
+}

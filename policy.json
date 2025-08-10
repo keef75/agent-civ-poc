@@ -1,0 +1,24 @@
+{
+  "generators": {
+    "gen-coder": {"weight": 1.0, "successes": 0, "attempts": 0, "avg_reward": 0.0},
+    "gen-coder-a": {"weight": 1.0, "successes": 0, "attempts": 0, "avg_reward": 0.0}, 
+    "gen-coder-b": {"weight": 1.0, "successes": 0, "attempts": 0, "avg_reward": 0.0}
+  },
+  "verifiers": {
+    "ver-checker": {"weight": 1.0, "successes": 0, "attempts": 0, "avg_reward": 0.0},
+    "ver-checker-a": {"weight": 1.0, "successes": 0, "attempts": 0, "avg_reward": 0.0},
+    "ver-checker-b": {"weight": 1.0, "successes": 0, "attempts": 0, "avg_reward": 0.0}
+  },
+  "challengers": {
+    "adv-challenger": {"weight": 1.0, "successes": 0, "attempts": 0, "avg_reward": 0.0},
+    "adv-challenger-a": {"weight": 1.0, "successes": 0, "attempts": 0, "avg_reward": 0.0}
+  },
+  "update_rules": {
+    "learning_rate": 0.1,
+    "exploration_factor": 0.05,
+    "reward_formula": "tests_passed - failures - 0.0001*tokens",
+    "ucb_confidence": 1.96
+  },
+  "last_updated": null,
+  "total_rounds": 0
+}

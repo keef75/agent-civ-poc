@@ -1,0 +1,310 @@
+{
+  "total_rounds": 30,
+  "task": "add_fractions",
+  "avg_duration": 0.29,
+  "avg_messages": 10.0,
+  "avg_belief": 0.96,
+  "success_rate": 1.0,
+  "all_summaries": [
+    {
+      "round": 33,
+      "task": "add_fractions",
+      "duration_seconds": 0.27,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "2f11654249c20407e393139c33e5aa1caa2891ebc18368eba61b2aa38f7185b9"
+    },
+    {
+      "round": 34,
+      "task": "add_fractions",
+      "duration_seconds": 0.29,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "9ebc3ea85cdf2a586651ac2c37690b96bcf28fd56607847e8ec735a50c8230f1"
+    },
+    {
+      "round": 35,
+      "task": "add_fractions",
+      "duration_seconds": 0.32,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "835ec9f5a062957d14f081175f5a2d9f0635be73d8b490add224c59f805c0e79"
+    },
+    {
+      "round": 36,
+      "task": "add_fractions",
+      "duration_seconds": 0.29,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "a85c071f49bd11a76b7a4dbf45ca1743d240d56fceed99c35562072aa1ee6e86"
+    },
+    {
+      "round": 37,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "51a3445895b872737b258efce3e4bb2af5b58b5d8937d05e10910ead84ac0ba2"
+    },
+    {
+      "round": 38,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "a6878bb8bdb94b319471caa70bb605718fcce440fc4e3932115fc65fc64ac17d"
+    },
+    {
+      "round": 39,
+      "task": "add_fractions",
+      "duration_seconds": 0.3,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "4fb90c0f03008887f725b0065435c46cedd7bc743c5f24bc4aae8991e4998f24"
+    },
+    {
+      "round": 40,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "2102305aea251779f5066316858d895ff7ed42b316d0e7fa30b1e93d86f78ace"
+    },
+    {
+      "round": 41,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "a877fdea69655dcdb153348a71d10bf24cc8d9e3fdc025e9a7ea60ace0192f11"
+    },
+    {
+      "round": 42,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "3536da2436391413003797d8aaddf2e74c47b92a479a6f554af9838c26dcc6b4"
+    },
+    {
+      "round": 43,
+      "task": "add_fractions",
+      "duration_seconds": 0.3,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "ffb48b01c4ed2bed987f5d537e3d67b3ef45506c8cfe0a7677b5698af89423ce"
+    },
+    {
+      "round": 44,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "d31536b287a3928588b7c493d002785c14011de9558697e9043ee691999ab85e"
+    },
+    {
+      "round": 45,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "4e77548e2e05500b295402ce9ad7e919e4c56847046cafe334779ffd89ec0079"
+    },
+    {
+      "round": 46,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "2f215ddbe43f1191e91b6e5c1768d355dcf40c882108043f5ab9a8df6c17c36d"
+    },
+    {
+      "round": 47,
+      "task": "add_fractions",
+      "duration_seconds": 0.29,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "3643b17d3c77040455583072c1f3bbf2dfb6d2b5b8c9c82499c11d383de0cfa2"
+    },
+    {
+      "round": 48,
+      "task": "add_fractions",
+      "duration_seconds": 0.29,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "c3995dc9c98e618780b22ddfc65c01c5caf44a5a8e963ec2349d8314e491d85d"
+    },
+    {
+      "round": 49,
+      "task": "add_fractions",
+      "duration_seconds": 0.3,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "56362101ab54da43ab819387792505f5cba19e514813f096f99cd27b569c7573"
+    },
+    {
+      "round": 50,
+      "task": "add_fractions",
+      "duration_seconds": 0.29,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "de868170aa44351fc5bbec13c941a8806fbf59a419b26f57d062ae36ccacadb0"
+    },
+    {
+      "round": 51,
+      "task": "add_fractions",
+      "duration_seconds": 0.29,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "befd062051c08fd5c476358423fd3e630211f8d69140657427aa4caf717e2552"
+    },
+    {
+      "round": 52,
+      "task": "add_fractions",
+      "duration_seconds": 0.3,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "684b6d604796cbae051a4ab31ecc81d0e4878b03c3b42510a5ca38f6b8b22308"
+    },
+    {
+      "round": 53,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "1973311c99d9ad26072897d8c30f8db76d0e2e0e2f1ce1c1f5aba0c7abbd76b7"
+    },
+    {
+      "round": 54,
+      "task": "add_fractions",
+      "duration_seconds": 0.31,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "0b974c7cb0240c191b962961867adf5ab72f8195a1dbe05f63143f88db0504aa"
+    },
+    {
+      "round": 55,
+      "task": "add_fractions",
+      "duration_seconds": 0.3,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "9821ccd14b71faf2a3bf03cc98b1784d75df0e715edb0cd4eec6dfdfefa9ae1d"
+    },
+    {
+      "round": 56,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "7cb5a02eb468f6b3df376b84c3b439d9f332f2af21ad41460bacf3512af60373"
+    },
+    {
+      "round": 57,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "b6ffba7d8d64f7bcbecfeed63663b4244ffdeac039f21987a82d8df662463096"
+    },
+    {
+      "round": 58,
+      "task": "add_fractions",
+      "duration_seconds": 0.29,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "f27aab2a81560849a05a6a3184f6d64b55b50480c4e33c2af2301b83708eeeed"
+    },
+    {
+      "round": 59,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "0e7b42b78d135fd809a139a452b8f429950905978d550a29c45e47ffebf23170"
+    },
+    {
+      "round": 60,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "5aca6ac0614deec794d14d3de4ba9d3e7c910d7ca0675b2a7715e3c73c473e5b"
+    },
+    {
+      "round": 61,
+      "task": "add_fractions",
+      "duration_seconds": 0.3,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "abec364f70249c7bfad41cb89926d6fb0971bf1aa20aac465c3741e35e2f41df"
+    },
+    {
+      "round": 62,
+      "task": "add_fractions",
+      "duration_seconds": 0.28,
+      "total_messages": 10,
+      "specs_count": 2,
+      "final_status": "accept",
+      "belief_p": 0.96,
+      "merkle_root": "e83ac3e71e69022f056d2a2b44408cff254f34a09e478035b2880bb8e2fbec23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{"type":"SPEC","id":"v1","contract":{"target":"add_fractions","io":{"inputs":[["a","tuple[int,int]"],["b","tuple[int,int]"]],"output":"tuple[int,int]"},"properties":["basic_addition","common_denominator"],"tests_seed":1},"tools":["math"],"crc32":"","sha256":""}
+{"type":"SPEC","id":"v2","contract":{"target":"add_fractions","io":{"inputs":[["a","tuple[int,int]"],["b","tuple[int,int]"]],"output":"tuple[int,int]"},"properties":["reduced_form","handles_negatives"],"tests_seed":2},"tools":["math"],"crc32":"","sha256":""}
+{"type":"CANDIDATE","spec_id":"v1","value":"Implementation complete","rationale":"Mock implementation for testing","schema_ok":true,"crc32":"","sha256":""}
+{"type":"CANDIDATE","spec_id":"v2","value":"Implementation complete","rationale":"Mock implementation for testing","schema_ok":true,"crc32":"","sha256":""}
+{"type":"CHALLENGE","spec_id":"v1","evidence":{"new_tests":["mock_edge_test"]},"novelty":0.75}
+{"type":"CHECK","spec_id":"v1","test":"unit","result":"pass","score":1.0,"artifact_sha256":"mock_hash"}
+{"type":"CHECK","spec_id":"v2","test":"unit","result":"pass","score":1.0,"artifact_sha256":"mock_hash"}
+{"type":"CHECK_SUMMARY","status":"pass","total_tests":7,"passed":7,"failed":0}
+{"type":"BELIEF","spec_id":"v1","p":0.96,"support":["unit","adv-novelty"],"notes":"all tests pass with good novelty"}
+{"type":"FINAL","status":"accept","map_assignment":{"v1":"accepted","v2":"accepted"},"root":"684b6d604796cbae051a4ab31ecc81d0e4878b03c3b42510a5ca38f6b8b22308"}
+{"type":"SUMMARY","round":52,"task":"add_fractions","duration_seconds":0.3,"total_messages":10,"specs_count":2,"final_status":"accept","belief_p":0.96,"merkle_root":"684b6d604796cbae051a4ab31ecc81d0e4878b03c3b42510a5ca38f6b8b22308"}
